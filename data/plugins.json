@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:26:26.287Z",
+  "generatedAt": "2026-11-29T10:23:01.204Z",
   "count": 242,
   "plugins": [
     {
@@ -17,7 +17,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-web-access#readme",
       "repository": "https://github.com/nicobailon/pi-web-access.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi",
@@ -35,7 +35,7 @@
         "scraping"
       ],
       "verified": true,
-      "stars": 1857
+      "stars": 1858
     },
     {
       "id": "pi-mcp-adapter",
@@ -52,7 +52,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-mcp-adapter#readme",
       "repository": "https://github.com/nicobailon/pi-mcp-adapter.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi",
@@ -65,7 +65,7 @@
         "llm"
       ],
       "verified": true,
-      "stars": 1671
+      "stars": 1670
     },
     {
       "id": "@narumitw/pi-plan-mode",
@@ -82,7 +82,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/narumiruna/pi-extensions#readme",
       "repository": "https://github.com/narumiruna/pi-extensions.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -91,7 +91,7 @@
         "planning"
       ],
       "verified": true,
-      "stars": 808
+      "stars": 814
     },
     {
       "id": "github:nicobailon/pi-messenger",
@@ -171,8 +171,8 @@
       "author": "nicobailon",
       "homepage": "https://github.com/nicobailon/pi-interactive-shell",
       "repository": "https://github.com/nicobailon/pi-interactive-shell",
-      "stars": 607,
-      "updatedAt": "2026-11-26",
+      "stars": 609,
+      "updatedAt": "2026-11-28",
       "keywords": [],
       "verified": true
     },
@@ -214,7 +214,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-powerline-footer#readme",
       "repository": "https://github.com/nicobailon/pi-powerline-footer.git",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi",
@@ -224,7 +224,7 @@
         "extension"
       ],
       "verified": true,
-      "stars": 478
+      "stars": 482
     },
     {
       "id": "github:HazAT/pi-config",
@@ -262,8 +262,8 @@
       "author": "justhil",
       "homepage": "https://github.com/justhil/pi-app",
       "repository": "https://github.com/justhil/pi-app",
-      "stars": 418,
-      "updatedAt": "2026-11-28",
+      "stars": 416,
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agentic-coding",
         "ai-agent",
@@ -372,7 +372,7 @@
       "author": "masurii",
       "homepage": "https://github.com/MasuRii/pi-rtk-optimizer#readme",
       "repository": "https://github.com/MasuRii/pi-rtk-optimizer.git",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi",
@@ -607,7 +607,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/MattDevy/pi-extensions/tree/main/packages/pi-simplify#readme",
       "repository": "https://github.com/MattDevy/pi-extensions.git",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -622,7 +622,7 @@
         "developer-tools"
       ],
       "verified": true,
-      "stars": 161
+      "stars": 162
     },
     {
       "id": "github:gustavonline/pi-desktop",
@@ -639,8 +639,8 @@
       "author": "gustavonline",
       "homepage": "https://github.com/gustavonline/pi-desktop",
       "repository": "https://github.com/gustavonline/pi-desktop",
-      "stars": 152,
-      "updatedAt": "2026-11-14",
+      "stars": 153,
+      "updatedAt": "2026-11-28",
       "keywords": [
         "coding-agent",
         "desktop-app",
@@ -649,6 +649,47 @@
         "rust",
         "tauri",
         "typescript"
+      ],
+      "verified": true
+    },
+    {
+      "id": "github:ShawTim/gemini-app2api",
+      "name": "ShawTim/gemini-app2api",
+      "description": "Zero-dependency native Gemini HTTP/2 gateway & in-process Pi extension (pi-gemini-app) connecting Gemini subscriptions t",
+      "type": "extension",
+      "source": "ShawTim/gemini-app2api",
+      "sourceKind": "github",
+      "installCommand": "pi install git:ShawTim/gemini-app2api",
+      "categories": [
+        "mcp",
+        "terminal"
+      ],
+      "author": "ShawTim",
+      "homepage": "https://github.com/ShawTim/gemini-app2api",
+      "repository": "https://github.com/ShawTim/gemini-app2api",
+      "stars": 148,
+      "updatedAt": "2026-11-29",
+      "keywords": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "dsh",
+        "gemini",
+        "gemini-carbon",
+        "gemini-hydrogen",
+        "gemini-neon",
+        "google-ai-pro",
+        "jio",
+        "llm-gateway",
+        "mcp",
+        "nodejs",
+        "openai-compatible",
+        "opencode",
+        "opencode-plugin",
+        "pi-agent",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-package"
       ],
       "verified": true
     },
@@ -679,47 +720,6 @@
         "pi-extension",
         "pi-package",
         "repoprompt"
-      ],
-      "verified": true
-    },
-    {
-      "id": "github:ShawTim/gemini-app2api",
-      "name": "ShawTim/gemini-app2api",
-      "description": "Zero-dependency native Gemini HTTP/2 gateway & in-process Pi extension (pi-gemini-app) connecting Gemini subscriptions t",
-      "type": "extension",
-      "source": "ShawTim/gemini-app2api",
-      "sourceKind": "github",
-      "installCommand": "pi install git:ShawTim/gemini-app2api",
-      "categories": [
-        "mcp",
-        "terminal"
-      ],
-      "author": "ShawTim",
-      "homepage": "https://github.com/ShawTim/gemini-app2api",
-      "repository": "https://github.com/ShawTim/gemini-app2api",
-      "stars": 143,
-      "updatedAt": "2026-11-28",
-      "keywords": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "dsh",
-        "gemini",
-        "gemini-carbon",
-        "gemini-hydrogen",
-        "gemini-neon",
-        "google-ai-pro",
-        "jio",
-        "llm-gateway",
-        "mcp",
-        "nodejs",
-        "openai-compatible",
-        "opencode",
-        "opencode-plugin",
-        "pi-agent",
-        "pi-coding-agent",
-        "pi-extension",
-        "pi-package"
       ],
       "verified": true
     },
@@ -793,7 +793,7 @@
       "author": "dimk90",
       "homepage": "https://github.com/dimk90/pi-context-view#readme",
       "repository": "https://github.com/dimk90/pi-context-view.git",
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi",
         "pi-extension",
@@ -804,7 +804,7 @@
         "tui"
       ],
       "verified": true,
-      "stars": 135
+      "stars": 136
     },
     {
       "id": "@abix5/pi-hindsight",
@@ -848,7 +848,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-harness",
         "ai",
@@ -875,7 +875,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "authoring",
@@ -903,7 +903,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "auto-stop",
@@ -932,7 +932,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -960,7 +960,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -988,7 +988,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-configuration",
         "ai",
@@ -1018,7 +1018,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1045,7 +1045,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1076,7 +1076,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1104,7 +1104,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1133,7 +1133,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1161,7 +1161,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-goals",
         "ai",
@@ -1190,7 +1190,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1218,7 +1218,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-documentation",
         "ai",
@@ -1248,7 +1248,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-observability",
         "ai",
@@ -1308,7 +1308,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1366,7 +1366,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1396,7 +1396,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1428,7 +1428,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1457,7 +1457,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-persona",
         "ai",
@@ -1486,7 +1486,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1514,7 +1514,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1542,7 +1542,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "background-process",
@@ -1571,7 +1571,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1599,7 +1599,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1627,7 +1627,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "agent-skills",
         "ai",
@@ -1658,7 +1658,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1688,7 +1688,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1717,7 +1717,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "ask-user-question",
@@ -1746,7 +1746,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "coding-agent",
@@ -1776,7 +1776,7 @@
       "author": "agiflow-ai",
       "homepage": "https://agimon.ai",
       "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "ai",
         "automation",
@@ -2042,7 +2042,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/chankov/agent-fleet",
       "repository": "https://github.com/chankov/agent-fleet.git",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "subagents",
         "subagent",
@@ -2193,7 +2193,7 @@
       "author": "GitHub Actions",
       "homepage": "https://www.cratis.io/ai/",
       "repository": "https://github.com/Cratis/AI.git",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "cratis",
         "pi-package",
@@ -3309,31 +3309,6 @@
       "verified": true
     },
     {
-      "id": "@nredd/pi-plan-mode",
-      "name": "@nredd/pi-plan-mode",
-      "description": "Pi extension that adds a Codex-like read-only /plan collaboration mode.",
-      "type": "extension",
-      "source": "@nredd/pi-plan-mode",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:nredd/pi-harness",
-      "categories": [
-        "subagents",
-        "plan"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/nredd/pi-harness/tree/main/packages/plan-mode#readme",
-      "repository": "https://github.com/nredd/pi-harness.git",
-      "updatedAt": "2026-11-10",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "pi",
-        "plan-mode",
-        "planning"
-      ],
-      "verified": true
-    },
-    {
       "id": "@nredd/pi-session-kit",
       "name": "@nredd/pi-session-kit",
       "description": "Session-scoped pi tools and commands, offline cross-machine usage stats and a portable privacy-only stats CLI. No daemon",
@@ -3462,7 +3437,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/linellazatin/opl-pi-sht#readme",
       "repository": "https://github.com/linellazatin/opl-pi-sht.git",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi",
         "pi-package",
@@ -3553,7 +3528,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/backnotprop/plannotator",
       "repository": "https://github.com/backnotprop/plannotator.git",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi-package",
         "plannotator",
@@ -4081,7 +4056,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-pretty#readme",
       "repository": "https://github.com/xynogen/pix-mono.git",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi",
         "pi-package",
@@ -4107,7 +4082,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-runtime#readme",
       "repository": "https://github.com/xynogen/pix-mono.git",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi",
         "pi-package",
@@ -4276,7 +4251,7 @@
       "author": "ranxianglei",
       "homepage": "https://github.com/ranxianglei/billion-context#readme",
       "repository": "https://github.com/ranxianglei/billion-context.git",
-      "updatedAt": "2026-11-17",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "context",
         "compression",
@@ -4588,7 +4563,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-harness#readme",
       "repository": "https://github.com/1aboveio/pi-better-harness.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -4619,7 +4594,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-subagents#readme",
       "repository": "https://github.com/1aboveio/pi-better-harness.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -4728,6 +4703,35 @@
       "updatedAt": "2026-03-30",
       "keywords": [
         "pi-package"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pi-chalin",
+      "name": "pi-chalin",
+      "description": "Pi Coding Agent extension for routed, memory-aware subagent workflows",
+      "type": "extension",
+      "source": "pi-chalin",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:0xkuze/pi-chalin",
+      "categories": [
+        "subagents",
+        "memory",
+        "plan"
+      ],
+      "author": "kuze",
+      "homepage": "https://github.com/0xkuze/pi-chalin#readme",
+      "repository": "https://github.com/0xkuze/pi-chalin.git",
+      "updatedAt": "2026-05-23",
+      "keywords": [
+        "pi-package",
+        "pi",
+        "pi-extension",
+        "pi-coding-agent",
+        "subagents",
+        "agentic",
+        "memory",
+        "orchestration"
       ],
       "verified": true
     },
@@ -5350,7 +5354,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/tmonk/pi-goal-x#readme",
       "repository": "https://github.com/tmonk/pi-goal-x.git",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi-package",
         "pi",
@@ -5976,7 +5980,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/stefclawd/pi-project-switcher#readme",
       "repository": "https://github.com/stefclawd/pi-project-switcher.git",
-      "updatedAt": "2026-09-22",
+      "updatedAt": "2026-11-28",
       "keywords": [
         "pi",
         "pi-package",
@@ -6136,6 +6140,33 @@
         "pi-extension",
         "pi-package",
         "thinking-level"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pi-rewind",
+      "name": "pi-rewind",
+      "description": "Checkpoint/rewind extension for the Pi coding agent — per-tool snapshots, /rewind command, Esc+Esc shortcut, safe restor",
+      "type": "extension",
+      "source": "pi-rewind",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:arpagon/pi-rewind",
+      "categories": [
+        "other"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://arpagon.github.io/pi-rewind",
+      "repository": "https://github.com/arpagon/pi-rewind.git",
+      "updatedAt": "2026-03-31",
+      "keywords": [
+        "pi",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-package",
+        "checkpoint",
+        "rewind",
+        "undo",
+        "git"
       ],
       "verified": true
     },
@@ -6302,7 +6333,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/wayne930242/pi-straw-boss#readme",
       "repository": "https://github.com/wayne930242/pi-straw-boss.git",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "keywords": [
         "pi-package",
         "pi",
@@ -6442,36 +6473,6 @@
         "context",
         "context-management",
         "token-optimization"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-usage-lite",
-      "name": "pi-usage-lite",
-      "description": "A minimal Pi Coding Agent extension that keeps selected provider quotas visible in the footer.",
-      "type": "extension",
-      "source": "pi-usage-lite",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:HossinAmin/pi-usage-lite",
-      "categories": [
-        "ui"
-      ],
-      "author": "hossin_amin",
-      "homepage": "https://github.com/HossinAmin/pi-usage-lite#readme",
-      "repository": "ssh://git@github.com/HossinAmin/pi-usage-lite.git",
-      "updatedAt": "2026-10-11",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "pi",
-        "pi-coding-agent",
-        "usage",
-        "quota",
-        "statusline",
-        "codex",
-        "kimi",
-        "claude",
-        "opencode"
       ],
       "verified": true
     },
