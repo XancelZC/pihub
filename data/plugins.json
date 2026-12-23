@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:53:12.359Z",
-  "count": 248,
+  "generatedAt": "2026-12-23T08:46:30.455Z",
+  "count": 245,
   "plugins": [
     {
       "id": "pi-web-access",
@@ -17,7 +17,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-web-access#readme",
       "repository": "https://github.com/nicobailon/pi-web-access.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -34,7 +34,7 @@
         "scraping"
       ],
       "verified": true,
-      "stars": 1934
+      "stars": 1935
     },
     {
       "id": "pi-mcp-adapter",
@@ -51,7 +51,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-mcp-adapter#readme",
       "repository": "https://github.com/nicobailon/pi-mcp-adapter.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -64,7 +64,7 @@
         "llm"
       ],
       "verified": true,
-      "stars": 1683
+      "stars": 1686
     },
     {
       "id": "@narumitw/pi-goal",
@@ -80,7 +80,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/narumiruna/pi-extensions#readme",
       "repository": "https://github.com/narumiruna/pi-extensions.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -89,7 +89,7 @@
         "automation"
       ],
       "verified": true,
-      "stars": 841
+      "stars": 842
     },
     {
       "id": "github:nicobailon/pi-messenger",
@@ -124,8 +124,8 @@
       "author": "nicobailon",
       "homepage": "https://github.com/nicobailon/pi-intercom",
       "repository": "https://github.com/nicobailon/pi-intercom",
-      "stars": 642,
-      "updatedAt": "2026-12-17",
+      "stars": 644,
+      "updatedAt": "2026-12-22",
       "keywords": [],
       "verified": true
     },
@@ -190,8 +190,8 @@
       "author": "ShawTim",
       "homepage": "https://github.com/ShawTim/gemini-app2api",
       "repository": "https://github.com/ShawTim/gemini-app2api",
-      "stars": 571,
-      "updatedAt": "2026-12-22",
+      "stars": 579,
+      "updatedAt": "2026-12-23",
       "keywords": [
         "antigravity",
         "claude-code",
@@ -254,8 +254,8 @@
       "author": "nicobailon",
       "homepage": "https://github.com/nicobailon/pi-powerline-footer",
       "repository": "https://github.com/nicobailon/pi-powerline-footer",
-      "stars": 493,
-      "updatedAt": "2026-12-20",
+      "stars": 494,
+      "updatedAt": "2026-12-22",
       "keywords": [],
       "verified": true
     },
@@ -273,8 +273,8 @@
       "author": "HazAT",
       "homepage": "https://github.com/HazAT/pi-config",
       "repository": "https://github.com/HazAT/pi-config",
-      "stars": 463,
-      "updatedAt": "2026-12-05",
+      "stars": 464,
+      "updatedAt": "2026-12-22",
       "keywords": [],
       "verified": true
     },
@@ -336,8 +336,8 @@
       "author": "xiaomoBoy",
       "homepage": "https://pi.xiaomovps.com",
       "repository": "https://github.com/xiaomoBoy/pi-bluebook",
-      "stars": 358,
-      "updatedAt": "2026-12-16",
+      "stars": 359,
+      "updatedAt": "2026-12-23",
       "keywords": [
         "agent-harness",
         "agent-skills",
@@ -578,8 +578,8 @@
       "author": "luongnv89",
       "homepage": "https://github.com/luongnv89/pi-extensions",
       "repository": "https://github.com/luongnv89/pi-extensions",
-      "stars": 172,
-      "updatedAt": "2026-12-17",
+      "stars": 173,
+      "updatedAt": "2026-12-23",
       "keywords": [],
       "verified": true
     },
@@ -615,28 +615,28 @@
       "stars": 170
     },
     {
-      "id": "github:minuque/pi-cc-extensions",
-      "name": "minuque/pi-cc-extensions",
+      "id": "pi-cc-extensions",
+      "name": "pi-cc-extensions",
       "description": "Claude Code-style TUI output with some personal touches and handy utilities.",
       "type": "extension",
-      "source": "minuque/pi-cc-extensions",
-      "sourceKind": "github",
+      "source": "pi-cc-extensions",
+      "sourceKind": "npm",
       "installCommand": "pi install git:minuque/pi-cc-extensions",
       "categories": [
         "ui"
       ],
       "author": "minuque",
-      "homepage": "https://github.com/minuque/pi-cc-extensions",
-      "repository": "https://github.com/minuque/pi-cc-extensions",
-      "stars": 166,
+      "homepage": "https://github.com/minuque/pi-cc-extensions#readme",
+      "repository": "https://github.com/minuque/pi-cc-extensions.git",
       "updatedAt": "2026-12-18",
       "keywords": [
-        "claude-code",
-        "pi-coding-agent",
+        "pi-package",
         "pi-extension",
-        "pi-package"
+        "pi-coding-agent",
+        "claude-code"
       ],
-      "verified": true
+      "verified": true,
+      "stars": 166
     },
     {
       "id": "github:ifiokjr/monopi",
@@ -692,8 +692,8 @@
       "author": "gustavonline",
       "homepage": "https://github.com/gustavonline/pi-desktop",
       "repository": "https://github.com/gustavonline/pi-desktop",
-      "stars": 154,
-      "updatedAt": "2026-12-11",
+      "stars": 155,
+      "updatedAt": "2026-12-22",
       "keywords": [
         "coding-agent",
         "desktop-app",
@@ -786,8 +786,8 @@
       "author": "w-winter",
       "homepage": "https://github.com/w-winter/dot314",
       "repository": "https://github.com/w-winter/dot314",
-      "stars": 145,
-      "updatedAt": "2026-12-21",
+      "stars": 146,
+      "updatedAt": "2026-12-23",
       "keywords": [
         "antigravity",
         "claude-code",
@@ -884,6 +884,34 @@
         "pi-package",
         "po",
         "session-shutdown"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@agimon-ai/po-builtin-tools",
+      "name": "@agimon-ai/po-builtin-tools",
+      "description": "Builtin find, ls, and write agent tools with web, native, and MCP renderers for Po.",
+      "type": "extension",
+      "source": "@agimon-ai/po-builtin-tools",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:AgiFlow/po",
+      "categories": [
+        "mcp",
+        "web",
+        "ui"
+      ],
+      "author": "agiflow-ai",
+      "homepage": "https://agimon.ai",
+      "repository": "https://github.com/AgiFlow/po.git",
+      "updatedAt": "2026-12-19",
+      "keywords": [
+        "ai",
+        "coding-agent",
+        "developer-tools",
+        "pi-extension",
+        "pi-package",
+        "po",
+        "tools"
       ],
       "verified": true
     },
@@ -1227,34 +1255,6 @@
         "pi-package",
         "po",
         "skills"
-      ],
-      "verified": true
-    },
-    {
-      "id": "@agimon-ai/po-infinite-canvas",
-      "name": "@agimon-ai/po-infinite-canvas",
-      "description": "Infinite canvas boards that connect artifacts, stories, and frames with labeled edges",
-      "type": "extension",
-      "source": "@agimon-ai/po-infinite-canvas",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:AgiFlow/po",
-      "categories": [
-        "other"
-      ],
-      "author": "agiflow-ai",
-      "homepage": "https://agimon.ai",
-      "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-12-19",
-      "keywords": [
-        "ai",
-        "coding-agent",
-        "developer-tools",
-        "infinite-canvas",
-        "pi-coding-agent",
-        "pi-extension",
-        "pi-package",
-        "po",
-        "typescript"
       ],
       "verified": true
     },
@@ -2186,7 +2186,7 @@
       "author": "GitHub Actions",
       "homepage": "https://www.cratis.io/ai/",
       "repository": "https://github.com/Cratis/AI.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "cratis",
         "pi-package",
@@ -2271,7 +2271,7 @@
     {
       "id": "@daytona/pi",
       "name": "@daytona/pi",
-      "description": "Pi coding agent extension that runs all tool calls inside a remote, ephemeral Daytona sandbox while the agent runs local",
+      "description": "Pi coding agent extension that runs all tool calls inside a remote Daytona sandbox while the agent runs locally",
       "type": "extension",
       "source": "@daytona/pi",
       "sourceKind": "npm",
@@ -2282,7 +2282,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/daytona/integrations/tree/main/packages/pi-extension#readme",
       "repository": "https://github.com/daytona/integrations.git",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -2328,7 +2328,7 @@
       "author": "estebanforge",
       "homepage": "https://github.com/EstebanForge/pi-extensions#readme",
       "repository": "https://github.com/EstebanForge/pi-extensions.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -2376,34 +2376,6 @@
       "verified": true
     },
     {
-      "id": "@geohar/pi-acp",
-      "name": "@geohar/pi-acp",
-      "description": "ACP adapter for pi coding agent (fork), with a bundled pi extension for subagent→plan",
-      "type": "extension",
-      "source": "@geohar/pi-acp",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:georgeharker/pi-acp",
-      "categories": [
-        "subagents",
-        "plan"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/georgeharker/pi-acp#readme",
-      "repository": "https://github.com/georgeharker/pi-acp.git",
-      "updatedAt": "2026-12-05",
-      "keywords": [
-        "pi-package",
-        "pi",
-        "pi-extension",
-        "pi-coding-agent",
-        "acp",
-        "agent-client-protocol",
-        "adapter",
-        "subagent"
-      ],
-      "verified": true
-    },
-    {
       "id": "@getpipher/vision",
       "name": "@getpipher/vision",
       "description": "Capability-aware vision + paste extension for the pi coding agent. Delegates image analysis to a vision model only when ",
@@ -2426,6 +2398,80 @@
         "image-analysis",
         "capability-aware"
       ],
+      "verified": true
+    },
+    {
+      "id": "@gigamori/pi-llm-wiki",
+      "name": "@gigamori/pi-llm-wiki",
+      "description": "Pi coding agent extension: llm-wiki knowledge base integration via subprocess boundary to Python common layer",
+      "type": "extension",
+      "source": "@gigamori/pi-llm-wiki",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:gigamori/pi-extensions",
+      "categories": [
+        "terminal"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/gigamori/pi-extensions#readme",
+      "repository": "https://github.com/gigamori/pi-extensions.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [],
+      "verified": true
+    },
+    {
+      "id": "@gigamori/pi-skill-fork",
+      "name": "@gigamori/pi-skill-fork",
+      "description": "Pi coding agent extension: context:fork skill support — runs skills in isolated subagent sessions",
+      "type": "skill",
+      "source": "@gigamori/pi-skill-fork",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:gigamori/pi-extensions",
+      "categories": [
+        "subagents",
+        "memory"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/gigamori/pi-extensions#readme",
+      "repository": "https://github.com/gigamori/pi-extensions.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [],
+      "verified": true
+    },
+    {
+      "id": "@gigamori/pi-taskflow",
+      "name": "@gigamori/pi-taskflow",
+      "description": "Pi coding agent extension: project-based task progress management with progress capture, routing, and drift detection",
+      "type": "extension",
+      "source": "@gigamori/pi-taskflow",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:gigamori/pi-extensions",
+      "categories": [
+        "plan"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/gigamori/pi-extensions#readme",
+      "repository": "https://github.com/gigamori/pi-extensions.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [],
+      "verified": true
+    },
+    {
+      "id": "@gigamori/pi-tool-loop-guard",
+      "name": "@gigamori/pi-tool-loop-guard",
+      "description": "Pi coding agent extension: aborts a session that repeatedly calls the same unregistered tool name",
+      "type": "extension",
+      "source": "@gigamori/pi-tool-loop-guard",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:gigamori/pi-extensions",
+      "categories": [
+        "memory",
+        "security"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/gigamori/pi-extensions#readme",
+      "repository": "https://github.com/gigamori/pi-extensions.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [],
       "verified": true
     },
     {
@@ -2465,7 +2511,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system#readme",
       "repository": "https://github.com/gotgenes/pi-packages.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -2828,44 +2874,6 @@
       "verified": true
     },
     {
-      "id": "@jmfederico/pi-web",
-      "name": "@jmfederico/pi-web",
-      "description": "Web UI for persistent Pi Coding Agent sessions in real workspaces.",
-      "type": "extension",
-      "source": "@jmfederico/pi-web",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:jmfederico/pi-web",
-      "categories": [
-        "subagents",
-        "memory",
-        "web",
-        "ui"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://pi-web.dev/",
-      "repository": "https://github.com/jmfederico/pi-web.git",
-      "updatedAt": "2026-12-21",
-      "keywords": [
-        "pi-package",
-        "pi",
-        "pi-web",
-        "pi-web-ui",
-        "pi-webui",
-        "pi-coding-agent",
-        "pi-coding-agent-web-ui",
-        "coding-agent",
-        "ai-coding-agent",
-        "agentic-development",
-        "developer-tools",
-        "web-ui",
-        "webui",
-        "browser-ui",
-        "remote-development",
-        "persistent-sessions"
-      ],
-      "verified": true
-    },
-    {
       "id": "@joyanhui/pi-ext-float-term",
       "name": "@joyanhui/pi-ext-float-term",
       "description": "Pi coding agent extension — floating terminal overlay (fish, lazygit, yazi) powered by node-pty",
@@ -2889,6 +2897,30 @@
         "floating-terminal",
         "terminal",
         "pty"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@juicesharp/rpiv-advisor",
+      "name": "@juicesharp/rpiv-advisor",
+      "description": "Pi extension. A second opinion the model can request from a stronger reviewer model before it acts.",
+      "type": "extension",
+      "source": "@juicesharp/rpiv-advisor",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:juicesharp/rpiv-mono",
+      "categories": [
+        "ui",
+        "code"
+      ],
+      "author": "juicesharp",
+      "homepage": "https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-advisor#readme",
+      "repository": "https://github.com/juicesharp/rpiv-mono.git",
+      "updatedAt": "2026-11-26",
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "rpiv",
+        "advisor"
       ],
       "verified": true
     },
@@ -2977,7 +3009,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/langchain-ai/langsmith-pi-extension#readme",
       "repository": "https://github.com/langchain-ai/langsmith-pi-extension.git",
-      "updatedAt": "2026-10-09",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "coding-agent",
         "langsmith",
@@ -3060,26 +3092,36 @@
       "verified": true
     },
     {
-      "id": "@llblab/pi-telegram",
-      "name": "@llblab/pi-telegram",
-      "description": "Telegram runtime adapter for Pi",
+      "id": "@lusor/pi-phone-use",
+      "name": "@lusor/pi-phone-use",
+      "description": "Phone use for Pi. Scrape, crawl and interact with mobile app data on iOS and Android devices through Lusor.",
       "type": "extension",
-      "source": "@llblab/pi-telegram",
+      "source": "@lusor/pi-phone-use",
       "sourceKind": "npm",
-      "installCommand": "pi install git:llblab/pi-telegram",
+      "installCommand": "pi install git:lusor-ai/lusor",
       "categories": [
-        "other"
+        "web"
       ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/llblab/pi-telegram",
-      "repository": "https://github.com/llblab/pi-telegram.git",
-      "updatedAt": "2026-12-20",
+      "author": "jethlo",
+      "homepage": "https://docs.lusor.ai",
+      "repository": "https://github.com/lusor-ai/lusor.git",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
-        "pi",
-        "telegram",
-        "bot",
-        "extension"
+        "pi-extension",
+        "pi-roam",
+        "pi-roam-plugin",
+        "phone",
+        "mobile",
+        "iphone",
+        "ios",
+        "android",
+        "phone-use",
+        "mobile-use",
+        "scrape",
+        "crawl",
+        "ai-agent",
+        "lusor"
       ],
       "verified": true
     },
@@ -3129,28 +3171,6 @@
       "verified": true
     },
     {
-      "id": "@manuelstolze/pi-hello-world",
-      "name": "@manuelstolze/pi-hello-world",
-      "description": "Example Pi coding agent extension that adds a /hello slash command.",
-      "type": "extension",
-      "source": "@manuelstolze/pi-hello-world",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:manuelstolze/pi-integrations",
-      "categories": [
-        "other"
-      ],
-      "author": "manuelstolze",
-      "homepage": "https://github.com/manuelstolze/pi-integrations#readme",
-      "repository": "https://github.com/manuelstolze/pi-integrations.git",
-      "updatedAt": "2026-10-21",
-      "keywords": [
-        "pi",
-        "pi-extension",
-        "pi-package"
-      ],
-      "verified": true
-    },
-    {
       "id": "@maxiaochao/pi-toolkit",
       "name": "@maxiaochao/pi-toolkit",
       "description": "Batteries-included Pi coding agent toolkit: visible Herdr subagents, background shells, apply_patch, cache diagnostics, ",
@@ -3167,7 +3187,7 @@
       "author": "maxiaochao",
       "homepage": "https://github.com/chaochaoxiaochao/pi-toolkit#readme",
       "repository": "https://github.com/chaochaoxiaochao/pi-toolkit.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -3181,38 +3201,6 @@
         "cache",
         "btw",
         "night-owl"
-      ],
-      "verified": true
-    },
-    {
-      "id": "@munstar0s/pishora",
-      "name": "@munstar0s/pishora",
-      "description": "Multi-model deliberation (OpenRouter fusion-style) as a native pi coding-agent extension",
-      "type": "extension",
-      "source": "@munstar0s/pishora",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:Munstar0s/PiShora",
-      "categories": [
-        "other"
-      ],
-      "author": "munstar0s",
-      "homepage": "https://github.com/Munstar0s/PiShora#readme",
-      "repository": "https://github.com/Munstar0s/PiShora.git",
-      "updatedAt": "2026-08-25",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "pi-agent",
-        "pi-coding-agent",
-        "extension",
-        "openrouter",
-        "openrouter fusion",
-        "fusion",
-        "multi-model",
-        "deliberation",
-        "fusion harness",
-        "ai",
-        "llm"
       ],
       "verified": true
     },
@@ -3262,6 +3250,39 @@
         "pi",
         "plan-mode",
         "planning"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@narumitw/pi-sync",
+      "name": "@narumitw/pi-sync",
+      "description": "Pi extension that syncs Pi configuration through Git, WebDAV, Cloudflare R2, or S3-compatible storage.",
+      "type": "skill",
+      "source": "@narumitw/pi-sync",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:narumiruna/pi-extensions",
+      "categories": [
+        "web"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+      "repository": "https://github.com/narumiruna/pi-extensions.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "pi",
+        "sync",
+        "r2",
+        "s3",
+        "webdav",
+        "nextcloud",
+        "synology",
+        "git",
+        "github",
+        "gitlab",
+        "forgejo",
+        "agent-skill"
       ],
       "verified": true
     },
@@ -3358,33 +3379,6 @@
       "verified": true
     },
     {
-      "id": "@opencode/console",
-      "name": "@opencode/console",
-      "description": "Connect Claude Code, Pi, Codex, DeepSeek Harness and Hermes Agent to an OpenCode Console workspace and enforce its polic",
-      "type": "extension",
-      "source": "@opencode/console",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:anomalyco/opencode-console-cli",
-      "categories": [
-        "other"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://opencode.ai/console/integrations/claude-code",
-      "repository": "https://github.com/anomalyco/opencode-console-cli.git",
-      "updatedAt": "2026-12-11",
-      "keywords": [
-        "opencode",
-        "claude-code",
-        "codex",
-        "pi-package",
-        "deepseek-harness",
-        "hermes-agent",
-        "coding-agent",
-        "policy"
-      ],
-      "verified": true
-    },
-    {
       "id": "@openlines/opl-pi-sht",
       "name": "@openlines/opl-pi-sht",
       "description": "opl-pi-sht (shouldHaveThat) Pi coding-agent extension kit: token-efficient context, tool and session safety, fingerprint",
@@ -3452,6 +3446,29 @@
         "pi-package",
         "pi-extension",
         "qdash"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@pandada8/pi-axonhub",
+      "name": "@pandada8/pi-axonhub",
+      "description": "Pi extension for discovering AxonHub models",
+      "type": "extension",
+      "source": "@pandada8/pi-axonhub",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:pandada8/pi-axonhub",
+      "categories": [
+        "other"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/pandada8/pi-axonhub#readme",
+      "repository": "https://github.com/pandada8/pi-axonhub.git",
+      "updatedAt": "2026-10-06",
+      "keywords": [
+        "pi",
+        "pi-extension",
+        "axonhub",
+        "llm"
       ],
       "verified": true
     },
@@ -3636,7 +3653,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/QuintinShaw/pi-dynamic-workflows#readme",
       "repository": "https://github.com/QuintinShaw/pi-dynamic-workflows.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -3703,6 +3720,28 @@
         "pi-extension",
         "supermemory",
         "memory"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@ravshansbox/pi-subagent",
+      "name": "@ravshansbox/pi-subagent",
+      "description": "Subagent extension for pi",
+      "type": "extension",
+      "source": "@ravshansbox/pi-subagent",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:ravshansbox/pi-subagent",
+      "categories": [
+        "subagents"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/ravshansbox/pi-subagent#readme",
+      "repository": "https://github.com/ravshansbox/pi-subagent.git",
+      "updatedAt": "2026-12-21",
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "subagent"
       ],
       "verified": true
     },
@@ -3791,7 +3830,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/sayedhfatimi/pi-cairn#readme",
       "repository": "https://github.com/sayedhfatimi/pi-cairn.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -3910,32 +3949,6 @@
         "subagent",
         "agent",
         "autonomous"
-      ],
-      "verified": true
-    },
-    {
-      "id": "@touchtechclub/pi-oc-todo",
-      "name": "@touchtechclub/pi-oc-todo",
-      "description": "Pi coding-agent extension: structured todo list tracking, ACP plan-compatible. Opencode-inspired.",
-      "type": "extension",
-      "source": "@touchtechclub/pi-oc-todo",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:TouchTechClub/pi-toolkit",
-      "categories": [
-        "plan"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/TouchTechClub/pi-toolkit/tree/main/packages/oc-todo#readme",
-      "repository": "https://github.com/TouchTechClub/pi-toolkit.git",
-      "updatedAt": "2026-06-13",
-      "keywords": [
-        "pi-coding-agent",
-        "pi-package",
-        "pi-extension",
-        "opencode",
-        "todo",
-        "todowrite",
-        "acp-plan"
       ],
       "verified": true
     },
@@ -4074,34 +4087,6 @@
       "verified": true
     },
     {
-      "id": "@xynogen/pix-pretty",
-      "name": "@xynogen/pix-pretty",
-      "description": "Enhanced tool output rendering with syntax highlighting, file icons, tree views, diff rendering, and FFF search",
-      "type": "extension",
-      "source": "@xynogen/pix-pretty",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:xynogen/pix-mono",
-      "categories": [
-        "memory",
-        "web",
-        "ui"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-pretty#readme",
-      "repository": "https://github.com/xynogen/pix-mono.git",
-      "updatedAt": "2026-12-08",
-      "keywords": [
-        "pi",
-        "pi-package",
-        "pi-extension",
-        "syntax-highlighting",
-        "fff",
-        "paste-chips",
-        "tool-rendering"
-      ],
-      "verified": true
-    },
-    {
       "id": "@xynogen/pix-runtime",
       "name": "@xynogen/pix-runtime",
       "description": "Pix shared runtime — versioned pix.json config, atomic persistence, typed change events",
@@ -4140,7 +4125,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/yandy/pi-packages#readme",
       "repository": "https://github.com/yandy/pi-packages",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package"
       ],
@@ -4168,71 +4153,6 @@
         "grep",
         "find",
         "graph"
-      ],
-      "verified": true
-    },
-    {
-      "id": "agent-ste",
-      "name": "agent-ste",
-      "description": "Simplified Technical English (ASD-STE100) enforcement for a coding agent. It gates a write, a commit message and a reply",
-      "type": "extension",
-      "source": "agent-ste",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:ctotheameron/agent-ste",
-      "categories": [
-        "code"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/ctotheameron/agent-ste#readme",
-      "repository": "https://github.com/ctotheameron/agent-ste.git",
-      "updatedAt": "2026-11-17",
-      "keywords": [
-        "pi",
-        "pi-package",
-        "pi-extension",
-        "ste",
-        "asd-ste100",
-        "simplified-technical-english",
-        "technical-writing",
-        "claude-code",
-        "claude-code-plugin",
-        "lint",
-        "linter",
-        "prose",
-        "gleam"
-      ],
-      "verified": true
-    },
-    {
-      "id": "atlas-project-harness",
-      "name": "atlas-project-harness",
-      "description": "Project Harness: a full-lifecycle workflow governance engine for AI-assisted coding.",
-      "type": "extension",
-      "source": "atlas-project-harness",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:sunwenzhe-git/atlas",
-      "categories": [
-        "plan"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/sunwenzhe-git/atlas#readme",
-      "repository": "https://github.com/sunwenzhe-git/atlas.git",
-      "updatedAt": "2026-12-22",
-      "keywords": [
-        "project-harness",
-        "agent-harness",
-        "harness-engineering",
-        "ai-coding-governance",
-        "pi-package",
-        "pi-extension",
-        "pi-coding-agent",
-        "pi",
-        "atlas",
-        "vibecoding",
-        "workflow",
-        "spec-driven",
-        "e2e",
-        "playwright"
       ],
       "verified": true
     },
@@ -4487,32 +4407,6 @@
       "verified": true
     },
     {
-      "id": "pi-9router",
-      "name": "pi-9router",
-      "description": "Pi Coding Agent extension for 9router with dynamic model discovery and local cache.",
-      "type": "extension",
-      "source": "pi-9router",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:ricatix/pi-9router",
-      "categories": [
-        "other"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/ricatix/pi-9router#readme",
-      "repository": "https://github.com/ricatix/pi-9router.git",
-      "updatedAt": "2026-06-18",
-      "keywords": [
-        "pi",
-        "pi-coding-agent",
-        "9router",
-        "llm",
-        "ai",
-        "provider",
-        "extension"
-      ],
-      "verified": true
-    },
-    {
       "id": "pi-9router-ext",
       "name": "pi-9router-ext",
       "description": "Pi Coding Agent extension for 9router — connect to your 9router AI routing proxy instance",
@@ -4579,7 +4473,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/fitchmultz/pi-agent-browser-native#readme",
       "repository": "https://github.com/fitchmultz/pi-agent-browser-native.git",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "agent-browser",
         "browser-automation",
@@ -4589,31 +4483,6 @@
         "pi-extension",
         "pi-package",
         "typescript"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-alibaba-bailian",
-      "name": "pi-alibaba-bailian",
-      "description": "Pi provider extension for Alibaba Cloud Model Studio (Bailian/DashScope) API keys",
-      "type": "extension",
-      "source": "pi-alibaba-bailian",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:WangTingYeYe/pi-alibaba-bailian",
-      "categories": [
-        "other"
-      ],
-      "author": "jiadun.wt",
-      "homepage": "https://github.com/WangTingYeYe/pi-alibaba-bailian#readme",
-      "repository": "https://github.com/WangTingYeYe/pi-alibaba-bailian.git",
-      "updatedAt": "2026-12-01",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "alibaba-cloud",
-        "bailian",
-        "dashscope",
-        "qwen"
       ],
       "verified": true
     },
@@ -4643,6 +4512,47 @@
       "verified": true
     },
     {
+      "id": "pi-as-you-go",
+      "name": "pi-as-you-go",
+      "description": "pi-coding-agent extension that adds support for PPQ.ai & Nano-GPT.com providers along with their auto models",
+      "type": "extension",
+      "source": "pi-as-you-go",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:tarsgate/pi-as-you-go",
+      "categories": [
+        "ui"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/tarsgate/pi-as-you-go#readme",
+      "repository": "https://github.com/tarsgate/pi-as-you-go.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [
+        "pi",
+        "pi-package",
+        "pi-extension",
+        "coding-agent",
+        "ai",
+        "llm",
+        "cli",
+        "tui",
+        "agent",
+        "ppq",
+        "ppq.ai",
+        "nanogpt",
+        "nano-gpt",
+        "automodel",
+        "auto-model",
+        "accountless",
+        "pay-as-you-go",
+        "PAYG",
+        "awto-pi-lot",
+        "autoclaw",
+        "bitcoin",
+        "lightning"
+      ],
+      "verified": true
+    },
+    {
       "id": "pi-background-tasks",
       "name": "pi-background-tasks",
       "description": "Pi extension for durable background shell tasks, read-only delegated agents, local attested Pi runs, and fixed-purpose F",
@@ -4660,7 +4570,7 @@
       "author": "ismailsaleekh",
       "homepage": "https://github.com/ismailsaleekh/pi-background-tasks#readme",
       "repository": "https://github.com/ismailsaleekh/pi-background-tasks.git",
-      "updatedAt": "2026-10-13",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -4697,7 +4607,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-background-tasks#readme",
       "repository": "https://github.com/1aboveio/pi-better-harness.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -4725,7 +4635,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-harness#readme",
       "repository": "https://github.com/1aboveio/pi-better-harness.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -4739,33 +4649,6 @@
         "remote-bash",
         "goal-tracking",
         "todo-tracking"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-browser-harness",
-      "name": "pi-browser-harness",
-      "description": "Browser control extension for pi — navigate, click, type, screenshot, and extract data from real Chrome via CDP",
-      "type": "extension",
-      "source": "pi-browser-harness",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:amankumarsingh77/pi-browser-harness",
-      "categories": [
-        "web"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/amankumarsingh77/pi-browser-harness#readme",
-      "repository": "https://github.com/amankumarsingh77/pi-browser-harness.git",
-      "updatedAt": "2026-11-14",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "browser",
-        "cdp",
-        "chrome",
-        "web-automation",
-        "screenshot",
-        "scraping"
       ],
       "verified": true
     },
@@ -4794,31 +4677,25 @@
       "verified": true
     },
     {
-      "id": "pi-cavallo",
-      "name": "pi-cavallo",
-      "description": "Generate and edit video in pi using Alibaba video models: HappyHorse 1.1/1.0, Wan 3.0, Wan 2.7 (T2V, I2V, R2V, Video-Edi",
+      "id": "pi-caveman",
+      "name": "pi-caveman",
+      "description": "Why use many token when few do trick. Caveman mode for pi — cuts ~75% output tokens while keeping full technical accurac",
       "type": "extension",
-      "source": "pi-cavallo",
+      "source": "pi-caveman",
       "sourceKind": "npm",
-      "installCommand": "pi install git:Fornace/pi-cavallo",
+      "installCommand": "pi install git:jonjonrankin/pi-caveman",
       "categories": [
-        "plan",
-        "terminal"
+        "other"
       ],
       "author": "GitHub Actions",
-      "homepage": "https://github.com/Fornace/pi-cavallo#readme",
-      "repository": "https://github.com/Fornace/pi-cavallo.git",
-      "updatedAt": "2026-11-02",
+      "homepage": "https://github.com/jonjonrankin/pi-caveman",
+      "repository": "https://github.com/jonjonrankin/pi-caveman.git",
+      "updatedAt": "2026-10-22",
       "keywords": [
-        "pi",
         "pi-package",
         "pi-extension",
-        "pi-coding-agent",
-        "alibaba",
-        "dashscope",
-        "happyhorse",
-        "video-generation",
-        "terminal"
+        "caveman",
+        "token-saving"
       ],
       "verified": true
     },
@@ -4937,7 +4814,7 @@
       "author": "elidickinson",
       "homepage": "https://github.com/elidickinson/pi-claude-bridge#readme",
       "repository": "https://github.com/elidickinson/pi-claude-bridge.git",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi",
@@ -4968,6 +4845,44 @@
       "verified": true
     },
     {
+      "id": "pi-code",
+      "name": "pi-code",
+      "description": "Claude Code experience for the pi coding agent: reads your .claude config (rules, commands, skills, hooks, output styles",
+      "type": "skill",
+      "source": "pi-code",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:ilovepixelart/pi-code",
+      "categories": [
+        "subagents",
+        "memory",
+        "mcp",
+        "web",
+        "plan"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/ilovepixelart/pi-code#readme",
+      "repository": "https://github.com/ilovepixelart/pi-code.git",
+      "updatedAt": "2026-12-22",
+      "keywords": [
+        "pi",
+        "pi-package",
+        "pi-coding-agent",
+        "pi-extension",
+        "extension",
+        "claude",
+        "claude-code",
+        "coding-agent",
+        "ai",
+        "mcp",
+        "hooks",
+        "skills",
+        "subagents",
+        "memory",
+        "todo"
+      ],
+      "verified": true
+    },
+    {
       "id": "pi-codegraphcontext",
       "name": "pi-codegraphcontext",
       "description": "Pi coding-agent extension for CodeGraphContext (CGC): index lifecycle gate, freshness sync, agent routing guidance, stat",
@@ -4985,6 +4900,35 @@
       "updatedAt": "2026-10-29",
       "keywords": [
         "pi-package"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pi-coding-agent-test",
+      "name": "pi-coding-agent-test",
+      "description": "Deterministic end-to-end testing for Pi Coding Agent extensions, tools, sessions, and TUI output.",
+      "type": "extension",
+      "source": "pi-coding-agent-test",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:alexshpunt/pi-coding-agent-test",
+      "categories": [
+        "memory",
+        "ui",
+        "terminal"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/alexshpunt/pi-coding-agent-test#readme",
+      "repository": "https://github.com/alexshpunt/pi-coding-agent-test.git",
+      "updatedAt": "2026-12-12",
+      "keywords": [
+        "pi-package",
+        "pi-coding-agent",
+        "testing",
+        "end-to-end",
+        "integration-testing",
+        "test-runner",
+        "terminal",
+        "tui"
       ],
       "verified": true
     },
@@ -5015,30 +4959,6 @@
         "llm",
         "prompt-caching",
         "ai"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-context-persistence",
-      "name": "pi-context-persistence",
-      "description": "Pi coding agent extension that re-injects AGENTS.md context after compaction.",
-      "type": "extension",
-      "source": "pi-context-persistence",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:alfonsodg/pi-context-persistence",
-      "categories": [
-        "memory"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/alfonsodg/pi-context-persistence#readme",
-      "repository": "https://github.com/alfonsodg/pi-context-persistence.git",
-      "updatedAt": "2026-10-25",
-      "keywords": [
-        "pi",
-        "extension",
-        "context",
-        "compaction",
-        "agents-md"
       ],
       "verified": true
     },
@@ -5104,27 +5024,28 @@
       "verified": true
     },
     {
-      "id": "pi-dashscope-native",
-      "name": "pi-dashscope-native",
-      "description": "Native Alibaba Cloud DashScope Qwen provider for Pi",
+      "id": "pi-dashscope",
+      "name": "pi-dashscope",
+      "description": "Alibaba DashScope (ModelStudio) provider for oh my pi — Qwen3, GLM-5, MiniMax M2.5, Kimi K2.5 via OpenAI-compatible codi",
       "type": "extension",
-      "source": "pi-dashscope-native",
+      "source": "pi-dashscope",
       "sourceKind": "npm",
-      "installCommand": "pi install git:Yiki21/pi-dashscope-native",
+      "installCommand": "pi install npm:pi-dashscope",
       "categories": [
         "other"
       ],
-      "author": "yiki21",
-      "homepage": "https://github.com/Yiki21/pi-dashscope-native#readme",
-      "repository": "https://github.com/Yiki21/pi-dashscope-native.git",
-      "updatedAt": "2026-10-03",
+      "author": "mkurman",
+      "repository": "",
+      "updatedAt": "2026-02-26",
       "keywords": [
         "pi-package",
-        "pi-extension",
-        "pi-provider",
         "dashscope",
+        "alibaba",
         "qwen",
-        "alibaba"
+        "glm",
+        "kimi",
+        "minimax",
+        "modelscope"
       ],
       "verified": true
     },
@@ -5200,7 +5121,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/dralban68/pi-dent-agent#readme",
       "repository": "https://github.com/dralban68/pi-dent-agent.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "coding-agent",
         "pi-extension",
@@ -5326,7 +5247,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/fabric-runtime/pi-fabric#readme",
       "repository": "https://github.com/fabric-runtime/pi-fabric.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -5397,30 +5318,6 @@
       "verified": true
     },
     {
-      "id": "pi-fireworks",
-      "name": "pi-fireworks",
-      "description": "Fireworks AI provider extension package for pi",
-      "type": "extension",
-      "source": "pi-fireworks",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:denniseijpe/pi-fireworks",
-      "categories": [
-        "other"
-      ],
-      "author": "denniseijpe",
-      "homepage": "https://github.com/denniseijpe/pi-fireworks#readme",
-      "repository": "https://github.com/denniseijpe/pi-fireworks.git",
-      "updatedAt": "2026-04-24",
-      "keywords": [
-        "pi-package",
-        "pi",
-        "pi-extension",
-        "fireworks",
-        "provider"
-      ],
-      "verified": true
-    },
-    {
       "id": "pi-fireworks-quota",
       "name": "pi-fireworks-quota",
       "description": "Fireworks AI quota dashboard for Pi: check balance, spending, token usage, cache efficiency and per-model costs with /fw",
@@ -5470,6 +5367,30 @@
         "pi-extension",
         "pi-package",
         "openrouter"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pi-glitchgate",
+      "name": "pi-glitchgate",
+      "description": "Pi coding agent extension providing access to Glitchgate models via API key authentication",
+      "type": "extension",
+      "source": "pi-glitchgate",
+      "sourceKind": "npm",
+      "installCommand": "pi install npm:pi-glitchgate",
+      "categories": [
+        "other"
+      ],
+      "author": "kmulliken",
+      "repository": "",
+      "updatedAt": "2026-03-30",
+      "keywords": [
+        "pi-package",
+        "pi",
+        "pi-extension",
+        "glitchgate",
+        "llm",
+        "coding-agent"
       ],
       "verified": true
     },
@@ -5565,27 +5486,6 @@
         "memory-aging",
         "context-fencing",
         "two-tier-memory"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-holyagent-skills",
-      "name": "pi-holyagent-skills",
-      "description": "Skills for any Pi session, with no HolyAgent extension, in these themes: design, iteration, delivery, and prompting.",
-      "type": "skill",
-      "source": "pi-holyagent-skills",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:davidbasilefilho/holyagent",
-      "categories": [
-        "memory",
-        "ui"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/davidbasilefilho/holyagent#readme",
-      "repository": "https://github.com/davidbasilefilho/holyagent.git",
-      "updatedAt": "2026-12-13",
-      "keywords": [
-        "pi-package"
       ],
       "verified": true
     },
@@ -5691,12 +5591,38 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/foomip/pi-keep-head-compaction#readme",
       "repository": "https://github.com/foomip/pi-keep-head-compaction.git",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi-extension",
         "compaction",
         "context"
+      ],
+      "verified": true
+    },
+    {
+      "id": "pi-landstrip",
+      "name": "pi-landstrip",
+      "description": "Sandboxed Bash and process-backed agents for Pi",
+      "type": "extension",
+      "source": "pi-landstrip",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:landstrip/landstrip",
+      "categories": [
+        "subagents",
+        "security",
+        "terminal"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/landstrip/landstrip#readme",
+      "repository": "https://github.com/landstrip/landstrip.git",
+      "updatedAt": "2026-12-23",
+      "keywords": [
+        "landstrip",
+        "pi-extension",
+        "pi-package",
+        "sandbox",
+        "subagents"
       ],
       "verified": true
     },
@@ -5796,7 +5722,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/irahardianto/pi-mcp-extension",
       "repository": "https://github.com/irahardianto/pi-mcp-extension.git",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "mcp",
@@ -5912,32 +5838,6 @@
       "verified": true
     },
     {
-      "id": "pi-observational-memory",
-      "name": "pi-observational-memory",
-      "description": "Observational memory extension for pi — cache-friendly tiered compaction with observations and reflections.",
-      "type": "extension",
-      "source": "pi-observational-memory",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:elpapi42/pi-observational-memory",
-      "categories": [
-        "memory"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/elpapi42/pi-observational-memory#readme",
-      "repository": "https://github.com/elpapi42/pi-observational-memory.git",
-      "updatedAt": "2026-09-20",
-      "keywords": [
-        "pi",
-        "pi-agent",
-        "pi-package",
-        "extension",
-        "observational-memory",
-        "memory",
-        "compaction"
-      ],
-      "verified": true
-    },
-    {
       "id": "pi-open-tui",
       "name": "pi-open-tui",
       "description": "A polished TUI for Pi coding agent: branded header, responsive footer, framed editor, thinking preview, and compact tool",
@@ -5953,7 +5853,7 @@
       "author": "oldsuns",
       "homepage": "https://github.com/OldSuns/pi-open-tui#readme",
       "repository": "https://github.com/OldSuns/pi-open-tui.git",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi",
@@ -6125,6 +6025,32 @@
       "verified": true
     },
     {
+      "id": "pi-provider-litellm",
+      "name": "pi-provider-litellm",
+      "description": "LiteLLM proxy provider extension for Pi",
+      "type": "extension",
+      "source": "pi-provider-litellm",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:balcsida/pi-provider-litellm",
+      "categories": [
+        "other"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/balcsida/pi-provider-litellm",
+      "repository": "https://github.com/balcsida/pi-provider-litellm.git",
+      "updatedAt": "2026-12-21",
+      "keywords": [
+        "pi-mono",
+        "pi-package",
+        "litellm",
+        "llm",
+        "extension",
+        "provider",
+        "proxy"
+      ],
+      "verified": true
+    },
+    {
       "id": "pi-provider-litellm-oidc",
       "name": "pi-provider-litellm-oidc",
       "description": "Keyless OIDC (Keycloak device flow) provider for LiteLLM gateways — pi coding agent extension",
@@ -6269,7 +6195,7 @@
       "author": "zhexusun10",
       "homepage": "https://github.com/zhexusun10/pi-timeout#readme",
       "repository": "https://github.com/zhexusun10/pi-timeout.git",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -6323,7 +6249,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/alpertarhan/pi-smart-compact#readme",
       "repository": "https://github.com/alpertarhan/pi-smart-compact.git",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-23",
       "keywords": [
         "pi-package",
         "pi",
@@ -6356,7 +6282,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/wayne930242/pi-straw-boss#readme",
       "repository": "https://github.com/wayne930242/pi-straw-boss.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "keywords": [
         "pi-package",
         "pi",
@@ -6550,36 +6476,6 @@
         "coding-agent",
         "context-window",
         "deterministic"
-      ],
-      "verified": true
-    },
-    {
-      "id": "pi-usage-lite",
-      "name": "pi-usage-lite",
-      "description": "A minimal Pi Coding Agent extension that shows Claude, Codex, Kimi, and OpenCode Zen usage limits in a row below the edi",
-      "type": "extension",
-      "source": "pi-usage-lite",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:HossinAmin/pi-usage-lite",
-      "categories": [
-        "ui"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/HossinAmin/pi-usage-lite#readme",
-      "repository": "https://github.com/HossinAmin/pi-usage-lite.git",
-      "updatedAt": "2026-11-28",
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "pi",
-        "pi-coding-agent",
-        "usage",
-        "quota",
-        "statusline",
-        "codex",
-        "kimi",
-        "claude",
-        "opencode"
       ],
       "verified": true
     },
