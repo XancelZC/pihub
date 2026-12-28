@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:49:19.682Z",
-  "count": 247,
+  "generatedAt": "2026-12-28T09:48:58.747Z",
+  "count": 250,
   "plugins": [
     {
       "id": "pi-web-access",
@@ -17,7 +17,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-web-access#readme",
       "repository": "https://github.com/nicobailon/pi-web-access.git",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi",
@@ -34,7 +34,7 @@
         "scraping"
       ],
       "verified": true,
-      "stars": 1942
+      "stars": 1947
     },
     {
       "id": "pi-mcp-adapter",
@@ -51,7 +51,7 @@
       "author": "nicopreme",
       "homepage": "https://github.com/nicobailon/pi-mcp-adapter#readme",
       "repository": "https://github.com/nicobailon/pi-mcp-adapter.git",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi",
@@ -67,29 +67,30 @@
       "stars": 1688
     },
     {
-      "id": "@narumitw/pi-goal",
-      "name": "@narumitw/pi-goal",
-      "description": "Pi extension for autonomous single-objective /goal completion.",
+      "id": "@narumitw/pi-plan-mode",
+      "name": "@narumitw/pi-plan-mode",
+      "description": "Pi extension that adds a Codex-like read-only /plan collaboration mode.",
       "type": "extension",
-      "source": "@narumitw/pi-goal",
+      "source": "@narumitw/pi-plan-mode",
       "sourceKind": "npm",
       "installCommand": "pi install git:narumiruna/pi-extensions",
       "categories": [
+        "subagents",
         "plan"
       ],
       "author": "GitHub Actions",
       "homepage": "https://github.com/narumiruna/pi-extensions#readme",
       "repository": "https://github.com/narumiruna/pi-extensions.git",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
         "pi",
-        "goal",
-        "automation"
+        "plan-mode",
+        "planning"
       ],
       "verified": true,
-      "stars": 845
+      "stars": 847
     },
     {
       "id": "github:nicobailon/pi-messenger",
@@ -169,8 +170,8 @@
       "author": "nicobailon",
       "homepage": "https://github.com/nicobailon/pi-interactive-shell",
       "repository": "https://github.com/nicobailon/pi-interactive-shell",
-      "stars": 615,
-      "updatedAt": "2026-12-19",
+      "stars": 616,
+      "updatedAt": "2026-12-28",
       "keywords": [],
       "verified": true
     },
@@ -232,7 +233,7 @@
       "homepage": "https://github.com/HazAT/pi-config",
       "repository": "https://github.com/HazAT/pi-config",
       "stars": 464,
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-28",
       "keywords": [],
       "verified": true
     },
@@ -253,8 +254,8 @@
       "author": "justhil",
       "homepage": "https://github.com/justhil/pi-app",
       "repository": "https://github.com/justhil/pi-app",
-      "stars": 433,
-      "updatedAt": "2026-12-27",
+      "stars": 432,
+      "updatedAt": "2026-12-28",
       "keywords": [
         "agentic-coding",
         "ai-agent",
@@ -775,8 +776,8 @@
       "author": "Pringled",
       "homepage": "https://github.com/Pringled/pi-extensions",
       "repository": "https://github.com/Pringled/pi-extensions",
-      "stars": 143,
-      "updatedAt": "2026-12-25",
+      "stars": 145,
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi",
         "pi-agent",
@@ -1619,35 +1620,6 @@
       "verified": true
     },
     {
-      "id": "@agimon-ai/po-runner",
-      "name": "@agimon-ai/po-runner",
-      "description": "Supervised shell execution, background process control, and run logs for Pi coding agents.",
-      "type": "extension",
-      "source": "@agimon-ai/po-runner",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:AgiFlow/po",
-      "categories": [
-        "terminal"
-      ],
-      "author": "agiflow-ai",
-      "homepage": "https://agimon.ai",
-      "repository": "https://github.com/AgiFlow/po.git",
-      "updatedAt": "2026-12-26",
-      "keywords": [
-        "ai",
-        "background-process",
-        "coding-agent",
-        "developer-tools",
-        "pi-coding-agent",
-        "pi-package",
-        "po",
-        "po-runner",
-        "process-supervision",
-        "shell"
-      ],
-      "verified": true
-    },
-    {
       "id": "@agimon-ai/po-sandbox",
       "name": "@agimon-ai/po-sandbox",
       "description": "Per-workspace sandboxes for Po: the system, unkernel and container providers, the shared image, the container lifecycle,",
@@ -2071,6 +2043,30 @@
       "verified": true
     },
     {
+      "id": "@arhen/pi-add-9router",
+      "name": "@arhen/pi-add-9router",
+      "description": "Pi Coding Agent extension for 9router — provider registration and model discovery only, no web tools",
+      "type": "extension",
+      "source": "@arhen/pi-add-9router",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:arhen/pi-extensions",
+      "categories": [
+        "web"
+      ],
+      "author": "arhen",
+      "homepage": "https://github.com/arhen/pi-extensions#readme",
+      "repository": "https://github.com/arhen/pi-extensions.git",
+      "updatedAt": "2026-10-08",
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "9router",
+        "ai-router",
+        "openai-proxy"
+      ],
+      "verified": true
+    },
+    {
       "id": "@braintrust/pi-extension",
       "name": "@braintrust/pi-extension",
       "description": "Braintrust extension for pi. Includes automatic tracing for pi sessions, turns, LLM calls, and tool executions to Braint",
@@ -2230,7 +2226,7 @@
       "author": "GitHub Actions",
       "homepage": "https://www.cratis.io/ai/",
       "repository": "https://github.com/Cratis/AI.git",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "cratis",
         "pi-package",
@@ -2683,7 +2679,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system#readme",
       "repository": "https://github.com/gotgenes/pi-packages.git",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "pi",
@@ -2900,30 +2896,6 @@
       "verified": true
     },
     {
-      "id": "@howarewoo/pi-schedule",
-      "name": "@howarewoo/pi-schedule",
-      "description": "Pi coding agent extension for session-scoped cron jobs that wake the session with a scheduled prompt.",
-      "type": "extension",
-      "source": "@howarewoo/pi-schedule",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:howarewoo/pi-schedule",
-      "categories": [
-        "memory"
-      ],
-      "author": "howarewoo",
-      "homepage": "https://github.com/howarewoo/pi-schedule#readme",
-      "repository": "https://github.com/howarewoo/pi-schedule.git",
-      "updatedAt": "2026-11-22",
-      "keywords": [
-        "cron",
-        "pi-coding-agent",
-        "pi-extension",
-        "pi-package",
-        "schedule"
-      ],
-      "verified": true
-    },
-    {
       "id": "@jc4649/pi-capability-index",
       "name": "@jc4649/pi-capability-index",
       "description": "pi coding-agent extension: pi-capability-index",
@@ -3114,6 +3086,58 @@
       "verified": true
     },
     {
+      "id": "@langfuse/pi-observability-plugin",
+      "name": "@langfuse/pi-observability-plugin",
+      "description": "Langfuse observability extension for the pi coding agent — traces prompts, agent turns, model generations, and tool call",
+      "type": "extension",
+      "source": "@langfuse/pi-observability-plugin",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:langfuse/pi-observability-plugin",
+      "categories": [
+        "other"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/langfuse/pi-observability-plugin#readme",
+      "repository": "https://github.com/langfuse/pi-observability-plugin.git",
+      "updatedAt": "2026-08-31",
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "pi",
+        "langfuse",
+        "observability",
+        "tracing",
+        "opentelemetry"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@latitude-data/pi-telemetry",
+      "name": "@latitude-data/pi-telemetry",
+      "description": "Pi coding agent extension that streams sessions to Latitude as OTLP traces",
+      "type": "extension",
+      "source": "@latitude-data/pi-telemetry",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:latitude-dev/latitude-llm.git",
+      "categories": [
+        "memory"
+      ],
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/latitude-dev/latitude-llm/tree/main/packages/telemetry/pi#readme",
+      "repository": "https://github.com/latitude-dev/latitude-llm.git#main",
+      "updatedAt": "2026-06-18",
+      "keywords": [
+        "pi",
+        "pi-coding-agent",
+        "telemetry",
+        "otlp",
+        "opentelemetry",
+        "latitude",
+        "pi-package"
+      ],
+      "verified": true
+    },
+    {
       "id": "@leo-alvarenga/pi-zen-frame",
       "name": "@leo-alvarenga/pi-zen-frame",
       "description": "A pi-coding-agent extension that gives the TUI editor a simple yet polished look and feel",
@@ -3230,7 +3254,7 @@
       "author": "maxiaochao",
       "homepage": "https://github.com/chaochaoxiaochao/pi-toolkit#readme",
       "repository": "https://github.com/chaochaoxiaochao/pi-toolkit.git",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -3296,27 +3320,26 @@
       "verified": true
     },
     {
-      "id": "@narumitw/pi-plan-mode",
-      "name": "@narumitw/pi-plan-mode",
-      "description": "Pi extension that adds a Codex-like read-only /plan collaboration mode.",
+      "id": "@narumitw/pi-goal",
+      "name": "@narumitw/pi-goal",
+      "description": "Pi extension for autonomous single-objective /goal completion.",
       "type": "extension",
-      "source": "@narumitw/pi-plan-mode",
+      "source": "@narumitw/pi-goal",
       "sourceKind": "npm",
       "installCommand": "pi install git:narumiruna/pi-extensions",
       "categories": [
-        "subagents",
         "plan"
       ],
       "author": "GitHub Actions",
       "homepage": "https://github.com/narumiruna/pi-extensions#readme",
       "repository": "https://github.com/narumiruna/pi-extensions.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "pi-extension",
         "pi",
-        "plan-mode",
-        "planning"
+        "goal",
+        "automation"
       ],
       "verified": true
     },
@@ -3390,6 +3413,39 @@
       "verified": true
     },
     {
+      "id": "@oma-home/pi-bailian",
+      "name": "@oma-home/pi-bailian",
+      "description": "阿里云百炼 (DashScope) 模型 Provider —— pi 扩展，支持多 API Key 管理与精选模型目录",
+      "type": "extension",
+      "source": "@oma-home/pi-bailian",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:oma-home/pi-bailian",
+      "categories": [
+        "other"
+      ],
+      "author": "wyf0931",
+      "homepage": "https://github.com/oma-home/pi-bailian#readme",
+      "repository": "https://github.com/oma-home/pi-bailian.git",
+      "updatedAt": "2026-08-08",
+      "keywords": [
+        "pi-package",
+        "pi-bailian",
+        "ohmyagent",
+        "bailian",
+        "dashscope",
+        "qwen",
+        "deepseek",
+        "kimi",
+        "glm",
+        "minimax",
+        "aliyun",
+        "alibaba-cloud",
+        "llm",
+        "model-provider"
+      ],
+      "verified": true
+    },
+    {
       "id": "@onkernel/browser-loop",
       "name": "@onkernel/browser-loop",
       "description": "Browser tools for your agent: framework-neutral tool catalog, per-model compilation, Kernel-browser execution, and a pi ",
@@ -3452,7 +3508,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/oqtopus-team/qdash/tree/develop/packages/pi-qcaleval#readme",
       "repository": "https://github.com/oqtopus-team/qdash.git",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -3475,7 +3531,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/oqtopus-team/qdash/tree/develop/packages/pi-qdash#readme",
       "repository": "https://github.com/oqtopus-team/qdash.git",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -3581,7 +3637,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/backnotprop/plannotator",
       "repository": "https://github.com/backnotprop/plannotator.git",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "plannotator",
@@ -3780,30 +3836,27 @@
       "verified": true
     },
     {
-      "id": "@realvendex/pi-loop",
-      "name": "@realvendex/pi-loop",
-      "description": "Pi coding-agent extension that adds a /loop command — run a prompt repeatedly with convergence detection, rich stop cond",
+      "id": "@remnic/plugin-pi",
+      "name": "@remnic/plugin-pi",
+      "description": "Remnic memory extension for Pi Coding Agent",
       "type": "extension",
-      "source": "@realvendex/pi-loop",
+      "source": "@remnic/plugin-pi",
       "sourceKind": "npm",
-      "installCommand": "pi install git:ZachDreamZ/pi-loop",
+      "installCommand": "pi install git:joshuaswarren/remnic",
       "categories": [
-        "ui"
+        "memory"
       ],
-      "author": "realvendex",
-      "homepage": "https://github.com/ZachDreamZ/pi-loop#readme",
-      "repository": "https://github.com/ZachDreamZ/pi-loop.git",
-      "updatedAt": "2026-07-12",
+      "author": "GitHub Actions",
+      "homepage": "https://github.com/joshuaswarren/remnic#readme",
+      "repository": "https://github.com/joshuaswarren/remnic.git",
+      "updatedAt": "2026-08-26",
       "keywords": [
+        "remnic",
+        "pi-package",
         "pi",
-        "pi-coding-agent",
-        "loop",
-        "agent",
-        "automation",
-        "claude-code",
-        "extension",
-        "self-improving",
-        "pi-package"
+        "memory",
+        "ai-agent",
+        "coding-agent"
       ],
       "verified": true
     },
@@ -3873,6 +3926,30 @@
         "context-management",
         "context-pruning",
         "prompt-caching"
+      ],
+      "verified": true
+    },
+    {
+      "id": "@seqyuan/pimodel",
+      "name": "@seqyuan/pimodel",
+      "description": "Import OpenAI-compatible model providers into PI models.json",
+      "type": "extension",
+      "source": "@seqyuan/pimodel",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:seqyuan/pimodel",
+      "categories": [
+        "other"
+      ],
+      "author": "seqyuan",
+      "homepage": "https://github.com/seqyuan/pimodel#readme",
+      "repository": "https://github.com/seqyuan/pimodel.git",
+      "updatedAt": "2026-12-04",
+      "keywords": [
+        "pi",
+        "pi-package",
+        "models",
+        "openai-compatible",
+        "cli"
       ],
       "verified": true
     },
@@ -4121,34 +4198,6 @@
       "verified": true
     },
     {
-      "id": "@xynogen/pix-pretty",
-      "name": "@xynogen/pix-pretty",
-      "description": "Enhanced tool output rendering with syntax highlighting, file icons, tree views, diff rendering, and FFF search",
-      "type": "extension",
-      "source": "@xynogen/pix-pretty",
-      "sourceKind": "npm",
-      "installCommand": "pi install git:xynogen/pix-mono",
-      "categories": [
-        "memory",
-        "web",
-        "ui"
-      ],
-      "author": "GitHub Actions",
-      "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-pretty#readme",
-      "repository": "https://github.com/xynogen/pix-mono.git",
-      "updatedAt": "2026-12-08",
-      "keywords": [
-        "pi",
-        "pi-package",
-        "pi-extension",
-        "syntax-highlighting",
-        "fff",
-        "paste-chips",
-        "tool-rendering"
-      ],
-      "verified": true
-    },
-    {
       "id": "@xynogen/pix-runtime",
       "name": "@xynogen/pix-runtime",
       "description": "Pix shared runtime — versioned pix.json config, atomic persistence, typed change events",
@@ -4357,7 +4406,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/Gentleman-Programming/gentle-shell#readme",
       "repository": "https://github.com/Gentleman-Programming/gentle-shell.git",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "pi",
@@ -4569,7 +4618,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/fitchmultz/pi-agent-browser-native#readme",
       "repository": "https://github.com/fitchmultz/pi-agent-browser-native.git",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "agent-browser",
         "browser-automation",
@@ -4705,7 +4754,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-harness#readme",
       "repository": "https://github.com/1aboveio/pi-better-harness.git",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -5015,7 +5064,7 @@
       "author": "zhexusun10",
       "homepage": "https://github.com/zhexusun10/pi-continuity#readme",
       "repository": "https://github.com/zhexusun10/pi-continuity.git",
-      "updatedAt": "2026-11-12",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "pi",
@@ -5151,7 +5200,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/dralban68/pi-dent-agent#readme",
       "repository": "https://github.com/dralban68/pi-dent-agent.git",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "coding-agent",
         "pi-extension",
@@ -5277,7 +5326,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/fabric-runtime/pi-fabric#readme",
       "repository": "https://github.com/fabric-runtime/pi-fabric.git",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -5385,7 +5434,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/chandra447/pi-hermes-memory#readme",
       "repository": "https://github.com/chandra447/pi-hermes-memory.git",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -5531,7 +5580,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/foomip/pi-keep-head-compaction#readme",
       "repository": "https://github.com/foomip/pi-keep-head-compaction.git",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-27",
       "keywords": [
         "pi-package",
         "pi-extension",
@@ -5579,7 +5628,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/landstrip/landstrip#readme",
       "repository": "https://github.com/landstrip/landstrip.git",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "landstrip",
         "pi-extension",
@@ -5939,6 +5988,27 @@
       "verified": true
     },
     {
+      "id": "pi-provider-alibaba-bailian",
+      "name": "pi-provider-alibaba-bailian",
+      "description": "pi provider extension for Alibaba Bailian (DashScope, OpenAI-compatible mode)",
+      "type": "extension",
+      "source": "pi-provider-alibaba-bailian",
+      "sourceKind": "npm",
+      "installCommand": "pi install git:ymy88/pi-provider-alibaba-bailian",
+      "categories": [
+        "other"
+      ],
+      "author": "ymy88",
+      "homepage": "https://github.com/ymy88/pi-provider-alibaba-bailian#readme",
+      "repository": "https://github.com/ymy88/pi-provider-alibaba-bailian.git",
+      "updatedAt": "2026-08-09",
+      "keywords": [
+        "pi-package",
+        "pi-provider"
+      ],
+      "verified": true
+    },
+    {
       "id": "pi-provider-alibaba-complete",
       "name": "pi-provider-alibaba-complete",
       "description": "Alibaba Cloud provider for Pi with Coding Plan, Token Plan, pay-as-you-go, dynamic catalogs, and verified reasoning cont",
@@ -6257,7 +6327,7 @@
       "author": "GitHub Actions",
       "homepage": "https://github.com/wayne930242/pi-straw-boss#readme",
       "repository": "https://github.com/wayne930242/pi-straw-boss.git",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "keywords": [
         "pi-package",
         "pi",
